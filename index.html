@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Familien-Zentrale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Familie Herz 🏠</h1>
+        <div id="member-badges">
+            <span class="member">Mama</span>
+            <span class="member">Papa</span>
+            <span class="member">Mia</span>
+            <span class="member">Johannes</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="app-section">
+            <h2>📅 Termine</h2>
+            <div class="card">
+                <div class="input-row" style="flex-wrap: wrap;">
+                    <input type="date" id="eventDate" style="flex: 1 1 40%;">
+                    <select id="eventMember" style="flex: 1 1 50%;">
+                        <option value="Alle">Für alle</option>
+                        <option value="Mama">Mama</option>
+                        <option value="Papa">Papa</option>
+                        <option value="Mia">Mia</option>
+                        <option value="Johannes">Johannes</option>
+                    </select>
+                    <input type="text" id="eventText" placeholder="Was steht an?" style="flex: 1 1 70%;">
+                    <button onclick="addEvent()" style="flex: 1 1 20%;">+</button>
+                </div>
+                <div id="eventList" class="list-container">
+                    </div>
+            </div>
+        </section>
+
+        <section class="app-section">
+            <h2>🍲 Essensplan</h2>
+            <div class="card">
+                <div class="input-row">
+                    <select id="mealDay">
+                        <option value="Mo">Mo</option>
+                        <option value="Di">Di</option>
+                        <option value="Mi">Mi</option>
+                        <option value="Do">Do</option>
+                        <option value="Fr">Fr</option>
+                        <option value="Sa">Sa</option>
+                        <option value="So">So</option>
+                    </select>
+                    <input type="text" id="mealText" placeholder="Was kochen wir?">
+                    <button onclick="addMeal()">+</button>
+                </div>
+                <div id="mealList" class="list-container">
+                    </div>
+            </div>
+        </section>
+
+        <section class="app-section">
+            <h2>🛒 Einkaufsliste</h2>
+            <div class="card">
+                <div class="input-row">
+                    <input type="date" id="shopDate" style="flex: 1 1 35%;">
+                    <input type="text" id="shopItem" placeholder="Was kaufen?" style="flex: 1 1 45%;">
+                    <button onclick="addShop()">+</button>
+                </div>
+                <div id="shopList" class="list-container">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Unsere Familien-Zentrale</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
